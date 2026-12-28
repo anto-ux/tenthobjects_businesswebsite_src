@@ -1,0 +1,6 @@
+{
+  "name": "TENTHOBJECTS — Private AI Workforces & Engineering Lab",
+  "description": "We engineer, deploy, and manage private AI workforces inside enterprise-controlled environments. AI Strategy, AI Engineering, and sovereign intelligence platforms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
