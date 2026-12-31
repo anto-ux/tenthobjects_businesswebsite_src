@@ -66,7 +66,7 @@ export function Footer({ onNavigate, onOpenEstimator }: FooterProps) {
 
           <div className="md:col-span-4 space-y-2.5 text-sm">
             <p className="font-mono text-xs text-zinc-500 mb-3">Get in Touch</p>
-            <p className="text-zinc-800 font-medium">hello@tenthobjects.com</p>
+            <p className="text-zinc-800 font-medium">hello@tenthobjects.in</p>
             <p className="text-xs text-zinc-500">
               Private Cloud · On-Office Servers · Global Delivery
             </p>
